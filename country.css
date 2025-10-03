@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: left;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+#search-input {
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    font-size: 16px;
+}
+#country-info {
+display: grid;
+grid-template-columns: auto auto auto auto;
+gap: 10px;
+justify-content: center;
+align-items: center;
+    
+}
+.country-card{
+    position: relative;
+    width: auto;
+height: auto;
+border: 1px solid #ddd;
+border-radius: 10px;
+justify-content: center;
+}
+.country-card:hover .additional-info {
+    visibility: visible;
+    opacity: 1;
+}
+
+.additional-info{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    background-color: #4CAF50;
+    visibility: hidden;
+    padding: 20px;
+    border: 1px solid white;
+    transition: opacity 0.5s;
+    text-align: center;
+}
+
+footer{
+    background-color: #4CAF50;
+    text-align: center;
+    color: white;
+    padding: 10px 0;
+}
+.light-mode{
+    background-color: #f0f0f0;
+    color: #333;
+}
+.dark-mode{
+    background-color: #333;
+    color: #f0f0f0;
+}
+button{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 10px 20px;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
